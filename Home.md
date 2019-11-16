@@ -5,5 +5,9 @@ yarn add firebase
 
 # 準備
 - AuthenticatonからGoogleを有効にする
-- Databaseを作成(ロックモード)
-- 
+- Realtime Databaseを作成(ロックモード)
+- ルールを設定する
+- project overviewでウェブアプリへのFirebaseの追加を行う
+- scriptないをmain.jsにコピー
+
+# チャットコンポーネントの定義
