@@ -11,3 +11,7 @@ yarn add firebase
 - scriptないをmain.jsにコピー
 
 # チャットコンポーネントの定義
+改行のみを<br>タグに変換してくれるコンポーネントの追加
+```
+yarn add vue-nl2br
+```
