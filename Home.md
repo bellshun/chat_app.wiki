@@ -8,7 +8,7 @@ yarn add firebase
 - Realtime Databaseを作成(ロックモード)
 - ルールを設定する
 - project overviewでウェブアプリへのFirebaseの追加を行う
-- scriptないをmain.jsにコピー
+- script内をmain.jsにコピー
 
 # チャットコンポーネントの定義
 改行のみを<br>タグに変換してくれるコンポーネントの追加
